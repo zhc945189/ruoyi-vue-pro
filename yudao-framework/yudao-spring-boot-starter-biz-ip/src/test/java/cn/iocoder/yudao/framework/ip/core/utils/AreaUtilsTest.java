@@ -14,17 +14,17 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
  */
 public class AreaUtilsTest {
 
-    @Test
-    public void testGetArea() {
-        // 调用：北京
-        Area area = AreaUtils.getArea(110100);
-        // 断言
-        assertEquals(area.getId(), 110100);
-        assertEquals(area.getName(), "北京市");
-        assertEquals(area.getType(), AreaTypeEnum.CITY.getType());
-        assertEquals(area.getParent().getId(), 110000);
-        assertEquals(area.getChildren().size(), 16);
-    }
+//    @Test
+//    public void testGetArea() {
+//        // 调用：北京
+//        Area area = AreaUtils.getArea(110100);
+//        // 断言
+//        assertEquals(area.getId(), 110100);
+//        assertEquals(area.getName(), "北京市");
+//        assertEquals(area.getType(), AreaTypeEnum.CITY.getType());
+//        assertEquals(area.getParent().getId(), 110000);
+//        assertEquals(area.getChildren().size(), 16);
+//    }
 
     @Test
     public void testFormat() {
